@@ -1,0 +1,28 @@
+{% extends "blog/base.html" %}
+{% block content %}
+<div style="padding: 30px;">
+    <div style="display: flex; align-items: center; gap: 20px;">
+
+        <img src="{{ user.profile.image.url }}" alt="Profile picture"
+            style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid #ddd;">
+
+        <div>
+            <h2>{{ user.username }}</h2>
+            <p>{{ user.email }}</p>
+        </div>
+    </div>
+    <form method="POST" class="register-form" enctype="multipart/form-data">
+
+        {% csrf_token %}
+        <fieldset>
+            <legend>Profile info</legend>
+            {{ u_form.as_p }}
+            {{ p_form.as_p }}
+
+        </fieldset>
+
+        <button type="submit">Update</button>
+
+    </form>
+</div>
+{% endblock content %}

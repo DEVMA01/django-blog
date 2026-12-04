@@ -1,0 +1,113 @@
+body {
+    background-color: #fafafa;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+h1 {
+    color: darkblue;
+    margin: 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+nav {
+    background-color: #343a40;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+.right-group {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.left-group {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+
+}
+
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.post {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 3px;
+}
+
+.post a {
+    color: #5f788a;
+    text-decoration: none;
+}
+
+.post time {
+    color: #6c757d;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.post h3 {
+    color: #444444;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.post p {
+    color: #333333;
+    line-height: 1.6;
+}
+
+.sidebar {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 3px;
+    align-self: flex-start;
+    /* only as tall as its own content */
+}
+
+.sidebar a {
+    color: #5f788a;
+    text-decoration: none;
+}
+
+.sidebar li {
+    margin-bottom: 8px;
+}
+
+nav h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
